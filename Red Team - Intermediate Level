@@ -1,0 +1,26 @@
+Hello, I wil show you my steps to get all ingredients:
+1- I've entred the website related to ip using attackbox device
+2- I used nmap to show if I can get any informations from ports, so I found port 22 "SSH" opened, and port 80 also
+3- I retured to the website and entered F12 to see if there is any hidden comments in html or any otherfiles
+4- I found the username at HTML code! : https://prnt.sc/bRDtFZ2CLPGK " R1ckRul3s "
+5- Now I have 2 problems, I don't now the password.. and I don't know the path of login page
+6- so I found that I can get more info using web content scanner tool, I usually use dirb 
+7- I've used dirb "http://IP" and it shows something new! : https://prnt.sc/7n_tcXlxseTL
+8- so I Have no access on server status path but I can see robots.txt, and I found something I feel like its password in robots.txt : https://prnt.sc/-lFCs4V57aQi
+9- now problem is I need login page path to test this username and password, so I started to use dirb in other way, I tried to search for extentions like .html, .php
+10- And I found it! in php extention : https://prnt.sc/WqyoJ0inSt-k
+11- I tried user and pass in login page and it works, then it redirects me to commands page in dashboard and I tried ls command to see what's there https://prnt.sc/8pjmUoH1wt8K
+12- I found 2 intresting txt files Sup3rS3cretPickl3Ingred.txt and clue.txt
+13- Finally I found first ingredient in first txt file, I had some trouble because cat , head , tail is denied to use, but finally I find it with less command
+14- the clue txt file said I should search in system files, so I start to use ls -la but I found nothing, then I tried to use ls -la /home and I found new thing, rick folder
+15- Found it using less /home/rick/ ! https://prnt.sc/5O09EZTST-ul 
+16- thats it https://prnt.sc/pffcfEMLblu_
+17- now final one:
+I don't have any new clues now, so I will continue with last clue.. I will show the paths with ls / command
+I found a lot of files like home , boot , dev , root , etc.. so its so slow to ls every file, we will use find command instead: 
+find / -type f -iname "*ingredient*"
+but I didn't found anything, and I can't found anything in root.. but wait I think its hidden.. so I tried to use ls root using sudo
+and Finally I found it! 3rd.txt
+https://prnt.sc/xX0J6ykqHwBB
+using sudo less /root/3rd.txt:
+https://prnt.sc/X5ESdaikqbEA
