@@ -1,0 +1,43 @@
+1- IP: identifies devices and route data across network,
+DNS (Domain Name System): Translate the domains into IP to connect with it, if we join a website using domain name like ieee.com, the DNS matches dns with the ip recorded to it then connect to ieee web server and access it.
+--------
+2- Commands Core 1:
+ls : lest all files
+cd : change directory
+pwd : print current directory
+cp : copy file
+mv : move file
+touch : create file
+rmdir : delete directory
+mkdir : make directory
+-------------
+Commands Core 2:
+netstat : show network connections to device
+ifconfig : show networt information
+find : find data in a file
+head : print first 10 lines in file, or use -n to specify 
+tail : print last 10 lines in file, and the same, but its continue running to show any new value stored
+less : its like cat but print data in 1 screen, then press enter to show more
+lsof : show opened files and processes
+cat : show file data
+ps : show proccess open throw terminal, if use aux it show opened processes, like Task Manager in windows
+sort : sort file
+----------
+Command Core 3:
+uniq : remove duplicated values from file " ordered dupliacted files only " so we need to make sort first
+passwd : change password
+kill : end "terminate" process
+sudo : run as adminstrator
+whoami : show the user who use system right now
+nano : text editor for files
+ln : link 
+-----------
+HTTP: Statless protocol, it can't save sessions and cookies for do "Remember me" way to stay logged in as example for 1 time
+status codes:
+200 or 2 with any number: success, and the change in number means success with diffrent state
+300 or 3 with any number: redirect and the change in number means success with diffrent state
+400 or 4 with any number: not found and the change in number means success with diffrent state
+
+methods: GET , POST
+GET: used for paths with no security needs like about us or polices because get sends data in url, we can't send important data like passwords in url 
+POST: used for paths with security needs like login or register, its more secure because it sends data in the HTTP Header
